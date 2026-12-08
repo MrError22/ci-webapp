@@ -8,5 +8,6 @@
 <body>
     <h1>Application Web CI - Version 2</h1>
     <p>Cette version a été envoyée sur GitHub par un push.</p>
+    <h2>Auto-deployed with Docker & Jenkins!</h2>
 </body>
 </html>
